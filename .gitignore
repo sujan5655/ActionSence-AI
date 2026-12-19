@@ -1,0 +1,3 @@
+.venv
+dataset/
+download_dataset.py
